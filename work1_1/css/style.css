@@ -37,10 +37,16 @@ section {
                 font-weight: bold;
                 font-size: 10px;
             }
+            &:hover {
+                background-color: rgb(51, 51, 51);
+            }
             &:nth-child(1) {
                 width: 80px;
                 border: none;
                 background-color: rgb(255, 99, 71);
+                &:hover {
+                    background-color: rgb(221, 92, 48);
+                }
             }
         }
     }
