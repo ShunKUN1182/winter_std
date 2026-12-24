@@ -118,3 +118,13 @@ section {
         }
     }
 }
+
+footer {
+    display: flex;
+    justify-content: center;
+    margin-top: 500px;
+    padding: 40px 0 12px;
+    p {
+        font-size: 12px;
+    }
+}
