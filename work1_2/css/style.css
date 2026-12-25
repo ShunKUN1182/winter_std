@@ -20,5 +20,16 @@ header {
 }
 
 .mv_wrap {
-    
+    height: 600px;
+    background-image: url("../img/03_bg.jpg");
+    background-position: bottom;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    h1 {
+        color: #fff;
+        border-bottom: 7px solid #fff;
+        font-size: 80px;
+    }
 }
